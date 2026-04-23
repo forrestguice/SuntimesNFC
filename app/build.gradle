@@ -3,12 +3,18 @@ plugins {
 }
 
 android {
+
+    namespace = "com.forrestguice.suntimes.nfc"
+    buildFeatures {
+        buildConfig = true
+    }
+
     defaultConfig {
         applicationId "com.forrestguice.suntimes.nfc"
         minSdkVersion 16
         //noinspection OldTargetApi
-        targetSdkVersion 33
-        compileSdk 33
+        targetSdkVersion 34
+        compileSdk 34
 
         versionCode 3
         versionName "0.1.2"
@@ -19,6 +25,7 @@ android {
 
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         missingDimensionStrategy 'version', 'androidx'
+        missingDimensionStrategy 'api', 'api34'
     }
 
     buildTypes {
