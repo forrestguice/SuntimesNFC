@@ -6,5 +6,11 @@
     <attr name="icActionHelp" format="reference" />
     <attr name="icActionAbout" format="reference" />
 
+    <attr name="colorTagDisabled" format="reference" />
+    <attr name="colorTagScanStart" format="reference" />
+    <attr name="colorTagScanEnd" format="reference" />
+    <attr name="colorTagTrue" format="reference" />
+    <attr name="colorTagFalse" format="reference" />
+
     <attr name="bottomBarSize" format="reference" />   <!-- TODO: move to SuntimesAddon -->
 </resources>
