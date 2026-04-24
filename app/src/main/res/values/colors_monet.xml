@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="window_bg_monet">@color/window_bg_monet_light</color>
+    <color name="colorAccent_monet">@color/colorAccent_monet_light</color>
+    <color name="colorPrimary_monet">@color/colorPrimary_monet_light</color>
+    <color name="colorPrimaryDark_monet">@color/colorPrimaryDark_monet_light</color>
+    <color name="surface_bg_monet">@color/surface_bg_monet_light</color>
+
+    <color name="window_bg_monet_light">@color/window_bg_contrast_light</color>
+    <color name="colorAccent_monet_light">@color/colorAccent_contrast_light</color>
+    <color name="colorPrimary_monet_light">@color/dialog_alt_light</color>
+    <color name="colorPrimaryDark_monet_light">@color/grey_500</color>
+    <color name="surface_bg_monet_light">@color/grey_100</color>
+
+    <color name="window_bg_monet_dark">@color/window_bg_contrast_dark</color>
+    <color name="colorAccent_monet_dark">@color/colorAccent_contrast_dark</color>
+    <color name="colorPrimary_monet_dark">@color/dialog_alt_dark</color>
+    <color name="colorPrimaryDark_monet_dark">@color/grey_850</color>
+    <color name="surface_bg_monet_dark">@color/grey_900</color>
+
+</resources>
