@@ -2,11 +2,11 @@
 <resources>
 
     <color name="window_bg_monet_light">@android:color/system_neutral1_100</color>
-    <color name="colorAccent_monet_light">@android:color/system_accent3_500</color>
-    <color name="colorPrimary_monet_light">@android:color/system_neutral1_300</color>
-    <color name="colorPrimaryDark_monet_light">@android:color/system_neutral1_500</color>
-    <color name="surface_bg_monet_light">@android:color/system_neutral2_100</color>
-    <color name="menu_bg_monet_light">@android:color/system_neutral2_200</color>
+    <color name="colorAccent_monet_light">@android:color/system_accent3_400</color>
+    <color name="colorPrimary_monet_light">@android:color/system_neutral1_50</color>
+    <color name="colorPrimaryDark_monet_light">@android:color/system_neutral1_300</color>
+    <color name="surface_bg_monet_light">@android:color/system_neutral2_50</color>
+    <color name="menu_bg_monet_light">@android:color/system_neutral2_50</color>
 
     <color name="window_bg_monet_dark">@android:color/system_neutral1_900</color>
     <color name="colorAccent_monet_dark">@android:color/system_accent3_200</color>
