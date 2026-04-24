@@ -7,6 +7,13 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_monet</item>
         <item name="colorAccent">@color/colorAccent_monet</item>
         <item name="colorSurface">@color/surface_bg_monet</item>
+
+        <item name="colorTagDisabled">@color/tag_disabled_monet</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_monet</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_monet</item>
+        <item name="colorTagTrue">@color/tag_true_monet</item>
+        <item name="colorTagFalse">@color/tag_false_monet</item>
+
         <item name="android:windowBackground">@color/window_bg_monet</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.AlarmNFC.BottomSheetDialog</item>
         <item name="actionBarPopupTheme">@style/MonetPopupTheme.System</item>
@@ -66,6 +73,13 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_monet_light</item>
         <item name="colorAccent">@color/colorAccent_monet_light</item>
         <item name="colorSurface">@color/surface_bg_monet_light</item>
+
+        <item name="colorTagDisabled">@color/tag_disabled_monet_light</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_monet_light</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_monet_light</item>
+        <item name="colorTagTrue">@color/tag_true_monet_light</item>
+        <item name="colorTagFalse">@color/tag_false_monet_light</item>
+
         <item name="android:windowBackground">@color/window_bg_monet_light</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.AlarmNFC.BottomSheetDialog</item>
         <item name="actionBarPopupTheme">@style/MonetPopupTheme.Light</item>
@@ -125,6 +139,13 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_monet_dark</item>
         <item name="colorAccent">@color/colorAccent_monet_dark</item>
         <item name="colorSurface">@color/surface_bg_monet_dark</item>
+
+        <item name="colorTagDisabled">@color/tag_disabled_monet_dark</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_monet_dark</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_monet_dark</item>
+        <item name="colorTagTrue">@color/tag_true_monet_dark</item>
+        <item name="colorTagFalse">@color/tag_false_monet_dark</item>
+
         <item name="android:windowBackground">@color/window_bg_monet_dark</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.AlarmNFC.BottomSheetDialog</item>
         <item name="actionBarPopupTheme">@style/MonetPopupTheme.Dark</item>

@@ -8,6 +8,11 @@
     <color name="colorPrimaryDark_monet">@color/colorPrimaryDark_monet_light</color>
     <color name="surface_bg_monet">@color/surface_bg_monet_light</color>
     <color name="menu_bg_monet">@color/menu_bg_monet_light</color>
+    <color name="tag_disabled_monet">@color/tag_disabled_monet_light</color>
+    <color name="tag_scan_start_monet">@color/tag_scan_start_monet_light</color>
+    <color name="tag_scan_end_monet">@color/tag_scan_end_monet_light</color>
+    <color name="tag_true_monet">@color/tag_true_monet_light</color>
+    <color name="tag_false_monet">@color/tag_false_monet_light</color>
 
     <color name="primary_text_monet_light">@android:color/primary_text_light</color>
     <color name="window_bg_monet_light">@color/window_bg_contrast_light</color>
@@ -16,6 +21,11 @@
     <color name="colorPrimaryDark_monet_light">@color/grey_500</color>
     <color name="surface_bg_monet_light">@color/grey_100</color>
     <color name="menu_bg_monet_light">@color/grey_200</color>
+    <color name="tag_disabled_monet_light">@color/grey_500</color>
+    <color name="tag_scan_start_monet_light">#FF018786</color>
+    <color name="tag_scan_end_monet_light">#FF6200EE</color>
+    <color name="tag_true_monet_light">#AAEB5B</color>
+    <color name="tag_false_monet_light">#FF4800</color>
 
     <color name="primary_text_monet_dark">@android:color/primary_text_dark</color>
     <color name="window_bg_monet_dark">@color/window_bg_contrast_dark</color>
@@ -24,5 +34,10 @@
     <color name="colorPrimaryDark_monet_dark">@color/grey_850</color>
     <color name="surface_bg_monet_dark">@color/grey_900</color>
     <color name="menu_bg_monet_dark">@color/grey_900</color>
+    <color name="tag_disabled_monet_dark">@color/grey_500</color>
+    <color name="tag_scan_start_monet_dark">#FF03DAC5</color>
+    <color name="tag_scan_end_monet_dark">#FFBB86FC</color>
+    <color name="tag_true_monet_dark">#AAEB5B</color>
+    <color name="tag_false_monet_dark">#FF4800</color>
 
 </resources>

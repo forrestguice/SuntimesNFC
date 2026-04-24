@@ -7,4 +7,9 @@
     <color name="colorPrimaryDark_monet">@color/colorPrimaryDark_monet_dark</color>
     <color name="surface_bg_monet">@color/surface_bg_monet_dark</color>
     <color name="menu_bg_monet">@color/menu_bg_monet_dark</color>
+    <color name="tag_disabled_monet">@color/tag_disabled_monet_dark</color>
+    <color name="tag_scan_start_monet">@color/tag_scan_start_monet_dark</color>
+    <color name="tag_scan_end_monet">@color/tag_scan_end_monet_dark</color>
+    <color name="tag_true_monet">@color/tag_true_monet_dark</color>
+    <color name="tag_false_monet">@color/tag_false_monet_dark</color>
 </resources>
