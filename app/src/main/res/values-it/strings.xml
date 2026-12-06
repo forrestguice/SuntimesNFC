@@ -22,7 +22,7 @@
     <br/><br/>
     Il tag NFC può essere riassegnato durante una sveglia attiva scansionando un altro tag almeno 5 volte.
     <br/><br/>
-    L'attività viene avviata in modalità configurazione quando aperta dal launcher; la scansione di un tag lo (ri)assegnerà per usi futuri.
+    L\'attività viene avviata in modalità configurazione quando aperta dal launcher; la scansione di un tag lo (ri)assegnerà per usi futuri.
     ]]></string>
     <string name="dismiss_challenge_title">Scansiona tag NFC</string>
     <string name="label_configuration_mode">Modalità di configurazione</string>
