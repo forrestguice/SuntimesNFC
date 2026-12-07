@@ -64,6 +64,11 @@ android {
         targetCompatibility JavaVersion.VERSION_1_8
     }
 
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
     android.defaultConfig.vectorDrawables.useSupportLibrary = true
 }
 
