@@ -7,8 +7,17 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_monet</item>
         <item name="colorAccent">@color/colorAccent_monet</item>
         <item name="colorSurface">@color/surface_bg_monet</item>
+
+        <item name="colorTagDisabled">@color/tag_disabled_monet</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_monet</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_monet</item>
+        <item name="colorTagTrue">@color/tag_true_monet</item>
+        <item name="colorTagFalse">@color/tag_false_monet</item>
+
         <item name="android:windowBackground">@color/window_bg_monet</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.AlarmNFC.BottomSheetDialog</item>
+        <item name="actionBarPopupTheme">@style/MonetPopupTheme.System</item>
+        <item name="popupMenuStyle">@style/MonetMenu.System</item>
 
         <item name="text_size_tiny">@dimen/text_size_tiny</item>
         <item name="text_size_xsmall">@dimen/text_size_xsmall</item>
@@ -64,8 +73,17 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_monet_light</item>
         <item name="colorAccent">@color/colorAccent_monet_light</item>
         <item name="colorSurface">@color/surface_bg_monet_light</item>
+
+        <item name="colorTagDisabled">@color/tag_disabled_monet_light</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_monet_light</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_monet_light</item>
+        <item name="colorTagTrue">@color/tag_true_monet_light</item>
+        <item name="colorTagFalse">@color/tag_false_monet_light</item>
+
         <item name="android:windowBackground">@color/window_bg_monet_light</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.AlarmNFC.BottomSheetDialog</item>
+        <item name="actionBarPopupTheme">@style/MonetPopupTheme.Light</item>
+        <item name="popupMenuStyle">@style/MonetMenu.Light</item>
 
         <item name="text_size_tiny">@dimen/text_size_tiny</item>
         <item name="text_size_xsmall">@dimen/text_size_xsmall</item>
@@ -121,8 +139,17 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_monet_dark</item>
         <item name="colorAccent">@color/colorAccent_monet_dark</item>
         <item name="colorSurface">@color/surface_bg_monet_dark</item>
+
+        <item name="colorTagDisabled">@color/tag_disabled_monet_dark</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_monet_dark</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_monet_dark</item>
+        <item name="colorTagTrue">@color/tag_true_monet_dark</item>
+        <item name="colorTagFalse">@color/tag_false_monet_dark</item>
+
         <item name="android:windowBackground">@color/window_bg_monet_dark</item>
         <item name="bottomSheetDialogTheme">@style/ThemeOverlay.AlarmNFC.BottomSheetDialog</item>
+        <item name="actionBarPopupTheme">@style/MonetPopupTheme.Dark</item>
+        <item name="popupMenuStyle">@style/MonetMenu.Dark</item>
 
         <item name="text_size_tiny">@dimen/text_size_tiny</item>
         <item name="text_size_xsmall">@dimen/text_size_xsmall</item>
@@ -170,6 +197,27 @@
         <item name="text_size_enormous">@dimen/xlargetext_size_enormous</item>
         <item name="actionBarSize">@dimen/xlarge_actionbar_size</item>
         <item name="bottomBarSize">@dimen/xlarge_bottombar_size</item>
+    </style>
+
+
+    <style name="MonetPopupTheme.System" parent="ThemeOverlay.MaterialComponents">
+        <item name="actionOverflowMenuStyle">@style/MonetMenu.System</item>
+    </style>
+    <style name="MonetPopupTheme.Dark" parent="ThemeOverlay.MaterialComponents.Dark">
+        <item name="actionOverflowMenuStyle">@style/MonetMenu.Dark</item>
+    </style>
+    <style name="MonetPopupTheme.Light" parent="ThemeOverlay.MaterialComponents.Light">
+        <item name="actionOverflowMenuStyle">@style/MonetMenu.Light</item>
+    </style>
+
+    <style name="MonetMenu.System" parent="Widget.MaterialComponents.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/monet_popupmenu_frame_ref</item>
+    </style>
+    <style name="MonetMenu.Dark" parent="Widget.MaterialComponents.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/monet_popupmenu_frame_dark</item>
+    </style>
+    <style name="MonetMenu.Light" parent="Widget.MaterialComponents.PopupMenu.Overflow">
+        <item name="android:popupBackground">@drawable/monet_popupmenu_frame_light</item>
     </style>
 
 </resources>

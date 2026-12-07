@@ -8,7 +8,11 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
         <item name="colorAccent">@color/colorAccent</item>
         <item name="colorSurface">@color/dialog_light</item>
-        <item name="android:textColor">@android:color/primary_text_light</item>
+        <item name="colorTagDisabled">@color/tag_disabled</item>
+        <item name="colorTagScanStart">@color/tag_scan_start</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end</item>
+        <item name="colorTagTrue">@color/tag_true</item>
+        <item name="colorTagFalse">@color/tag_false</item>
 
         <item name="icActionSnooze">@drawable/ic_baseline_snooze_24_light</item>
         <item name="icActionDismiss">@drawable/ic_baseline_cancel_24_light</item>
@@ -74,7 +78,6 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
         <item name="colorAccent">@color/colorAccent</item>
         <item name="colorSurface">@color/surface_bg_contrast</item>
-        <item name="android:textColor">@android:color/primary_text_light</item>
         <item name="android:windowBackground">@color/window_bg_contrast</item>
     </style>
     <style name="Theme.SuntimesNFC.System1.Small" parent="Theme.SuntimesNFC.System1">
@@ -122,7 +125,11 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_dark</item>
         <item name="colorAccent">@color/colorAccent_dark</item>
         <item name="colorSurface">@color/dialog_dark</item>
-        <item name="android:textColor">@android:color/primary_text_dark</item>
+        <item name="colorTagDisabled">@color/tag_disabled_dark</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_dark</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_dark</item>
+        <item name="colorTagTrue">@color/tag_true_dark</item>
+        <item name="colorTagFalse">@color/tag_false_dark</item>
 
         <item name="icActionSnooze">@drawable/ic_baseline_snooze_24</item>
         <item name="icActionDismiss">@drawable/ic_baseline_cancel_24</item>
@@ -188,7 +195,6 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_dark</item>
         <item name="colorAccent">@color/colorAccent_dark</item>
         <item name="colorSurface">@color/surface_bg_contrast_dark</item>
-        <item name="android:textColor">@android:color/primary_text_dark</item>
         <item name="android:windowBackground">@color/window_bg_contrast_dark</item>
     </style>
     <style name="Theme.SuntimesNFC.Dark1.Small" parent="Theme.SuntimesNFC.Dark1">
@@ -236,7 +242,11 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_light</item>
         <item name="colorAccent">@color/colorAccent_light</item>
         <item name="colorSurface">@color/dialog_light</item>
-        <item name="android:textColor">@android:color/primary_text_light</item>
+        <item name="colorTagDisabled">@color/tag_disabled_light</item>
+        <item name="colorTagScanStart">@color/tag_scan_start_light</item>
+        <item name="colorTagScanEnd">@color/tag_scan_end_light</item>
+        <item name="colorTagTrue">@color/tag_true_light</item>
+        <item name="colorTagFalse">@color/tag_false_light</item>
 
         <item name="icActionSnooze">@drawable/ic_baseline_snooze_24_light</item>
         <item name="icActionDismiss">@drawable/ic_baseline_cancel_24_light</item>
@@ -302,7 +312,6 @@
         <item name="colorPrimaryDark">@color/colorPrimaryDark_light</item>
         <item name="colorAccent">@color/colorAccent_light</item>
         <item name="colorSurface">@color/surface_bg_contrast_light</item>
-        <item name="android:textColor">@android:color/primary_text_light</item>
         <item name="android:windowBackground">@color/window_bg_contrast_light</item>
     </style>
     <style name="Theme.SuntimesNFC.Light1.Small" parent="Theme.SuntimesNFC.Light1">

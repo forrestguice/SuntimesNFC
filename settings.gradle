@@ -1,3 +1,4 @@
 rootProject.name = "Suntimes NFC"
+includeBuild("SuntimesAddon/build-logic/localization")
 include ':SuntimesAddon' , ':app'
 project(':SuntimesAddon').projectDir = new File(rootDir, 'SuntimesAddon/suntimesaddon/')

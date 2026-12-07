@@ -26,6 +26,7 @@ import android.content.ContentUris;
 import android.content.Context;
 import android.content.Intent;
 import android.content.IntentFilter;
+import android.content.res.TypedArray;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Vibrator;
@@ -80,6 +81,7 @@ public class MainActivity extends AppCompatActivity
 
     private ImageView icon;
     private TextView text_title, text_summary;
+    private int colorDisabled, colorStart, colorEnd, colorTrue, colorFalse;
 
     @Override
     protected void attachBaseContext(Context context)
@@ -150,6 +152,14 @@ public class MainActivity extends AppCompatActivity
 
     protected void initViews(Context context)
     {
+        TypedArray a = obtainStyledAttributes(new int[] { R.attr.colorTagDisabled, R.attr.colorTagScanStart, R.attr.colorTagScanEnd, R.attr.colorTagTrue, R.attr.colorTagFalse });
+        colorDisabled = ContextCompat.getColor(this, a.getResourceId(0, R.color.tag_disabled));
+        colorStart = ContextCompat.getColor(this, a.getResourceId(1, R.color.tag_scan_start));
+        colorEnd = ContextCompat.getColor(this, a.getResourceId(2, R.color.tag_scan_end));
+        colorTrue = ContextCompat.getColor(this, a.getResourceId(3, R.color.tag_true));
+        colorFalse = ContextCompat.getColor(this, a.getResourceId(4, R.color.tag_false));
+        a.recycle();
+
         Toolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
 
@@ -330,7 +340,7 @@ public class MainActivity extends AppCompatActivity
     {
         scan_locked = true;
         stopAnimateColors();
-        icon.setColorFilter(ContextCompat.getColor(MainActivity.this, R.color.tag_true));
+        icon.setColorFilter(colorTrue);
 
         if (alarmID != null) {
             text_title.setText(getString(R.string.label_right_tag));
@@ -367,7 +377,7 @@ public class MainActivity extends AppCompatActivity
         wrongTagCount++;
 
         stopAnimateColors();
-        icon.setColorFilter(ContextCompat.getColor(MainActivity.this, R.color.tag_false));
+        icon.setColorFilter(colorFalse);
 
         text_title.setText(getString(R.string.label_wrong_tag));
 
@@ -489,15 +499,12 @@ public class MainActivity extends AppCompatActivity
     {
         if (nfcSupported())
         {
-            int startColor = ContextCompat.getColor(MainActivity.this, R.color.tag_scan_start);
-            int endColor = ContextCompat.getColor(MainActivity.this, R.color.tag_scan_end);
             int duration = getResources().getInteger(R.integer.anim_scan_duration);
-            animateColors(startColor, endColor, duration, new AccelerateDecelerateInterpolator(MainActivity.this, null));
+            animateColors(colorStart, colorEnd, duration, new AccelerateDecelerateInterpolator(MainActivity.this, null));
 
         } else {
-            int disabledColor = ContextCompat.getColor(MainActivity.this, R.color.tag_disabled);
             if (icon != null) {
-                icon.setColorFilter(disabledColor);
+                icon.setColorFilter(colorDisabled);
             }
         }
     }

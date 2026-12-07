@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <color name="primary_text_monet">@color/primary_text_monet_dark</color>
     <color name="window_bg_monet">@color/window_bg_monet_dark</color>
     <color name="colorAccent_monet">@color/colorAccent_monet_dark</color>
     <color name="colorPrimary_monet">@color/colorPrimary_monet_dark</color>
     <color name="colorPrimaryDark_monet">@color/colorPrimaryDark_monet_dark</color>
     <color name="surface_bg_monet">@color/surface_bg_monet_dark</color>
+    <color name="menu_bg_monet">@color/menu_bg_monet_dark</color>
+    <color name="tag_disabled_monet">@color/tag_disabled_monet_dark</color>
+    <color name="tag_scan_start_monet">@color/tag_scan_start_monet_dark</color>
+    <color name="tag_scan_end_monet">@color/tag_scan_end_monet_dark</color>
+    <color name="tag_true_monet">@color/tag_true_monet_dark</color>
+    <color name="tag_false_monet">@color/tag_false_monet_dark</color>
 </resources>
