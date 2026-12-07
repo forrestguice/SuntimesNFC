@@ -1,5 +1,5 @@
 # Suntimes NFC
-An NFC add-on for Suntimes Alarms. It depends on [Suntimes v0.15.0](https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/) or later.
+An NFC add-on for Suntimes Alarms; dismiss alarms using an NFC tag. It depends on [Suntimes v0.15.0](https://f-droid.org/en/packages/com.forrestguice.suntimeswidget/) or later.
 
 [![GitHub release](https://img.shields.io/github/release/forrestguice/SuntimesNFC.svg)](https://github.com/forrestguice/SuntimesNFC/releases)
 [![Android CI](https://github.com/forrestguice/SuntimesNFC/workflows/Android%20CI/badge.svg?branch=main)](https://github.com/forrestguice/SuntimesNFC/actions?query=branch%3Amain)
@@ -17,9 +17,9 @@ Features:
 ## Donations ##
 Do you find value in this software? Please pay as you feel.
 
-[![paypal](https://www.paypalobjects.com/webstatic/en_US/i/btn/png/silver-rect-paypal-26px.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NZJ5FJBCKY6K2)
-
 <noscript><a href="https://liberapay.com/forrestguice/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a></noscript>
+
+[![paypal](https://www.paypalobjects.com/webstatic/en_US/i/btn/png/silver-rect-paypal-26px.png)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=NZJ5FJBCKY6K2)
 
 
 ## Bug Reports ##
@@ -38,7 +38,7 @@ __Suntimes NFC is an add-on for Suntimes.__ It uses the `suntimes.permission.REA
 
 
 ## Legal Stuff
-Copyright (C) 2022-2025 **Forrest Guice**
+Copyright (C) 2022-2026 **Forrest Guice**
 ```
 Suntimes NFC is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by

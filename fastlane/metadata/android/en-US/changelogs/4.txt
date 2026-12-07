@@ -1,0 +1,3 @@
+- adds "Material You" app themes.
+- adds translation to Italian.
+- updates targetSdk to Android 14.
