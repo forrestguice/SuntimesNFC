@@ -2,16 +2,16 @@
 <resources>
     <string name="app_legal1"><![CDATA[
         <b>Codice sorgente:</b><br />
-        Copyright &#169 2022-2025 Forrest Guice <br />
+        Copyright &#169 2022-2026 Forrest Guice <br />
         Codice sorgente disponibile sotto licenza GPLv3.
     ]]></string>
-    <string name="app_version"><![CDATA[<b>Versione:</b>]]> %s</string>
-    <string name="app_provider_version"><![CDATA[<b>Suntimes:</b>]]> %s</string>
+    <string name="app_version"><![CDATA[<b>Versione:</b>]]> %1$s</string>
+    <string name="app_provider_version"><![CDATA[<b>Suntimes:</b>]]> %1$s</string>
     <string name="app_support_url"><![CDATA[
         <b>Supporto:</b> visita il
         <a href="https://github.com/forrestguice/SuntimesNFC/issues">tracker delle segnalazioni</a> per inviare una richiesta.
     ]]></string>
-    <string name="format_help"><![CDATA[%s<br/><br/>%s]]></string>
+    <string name="format_help"><![CDATA[%1$s<br/><br/>%2$s]]></string>
     <string name="help_addon"><![CDATA[
     Un componente aggiuntivo per Suntimes Sveglie che permette di disattivare le sveglie con un tag NFC.
     ]]></string>
@@ -31,7 +31,7 @@
     <string name="label_saved_tag">Tag assegnato</string>
     <string name="label_right_tag">Sveglia disattivata</string>
     <string name="label_wrong_tag">Tag errato!</string>
-    <string name="summary_wrong_tag">Scansiona almeno %s.</string>
+    <string name="summary_wrong_tag">Scansiona almeno %1$s.</string>
     <string name="label_not_supported">Non supportato</string>
     <string name="summary_not_supported">Impossibile rilevare l\'hardware NFC.</string>
     <string name="action_dismiss">Ignora</string>
@@ -40,7 +40,8 @@
     <string name="action_help">Aiuto</string>
     <string name="action_about">A proposito</string>
     <plurals name="scanNumMoreTimes">
-        <item quantity="one">%s altra volta</item>
-        <item quantity="other">%s altre volte</item>
+        <item quantity="one">%1$s altra volta</item>
+        <item quantity="other">%1$s altre volte</item>
+        <item quantity="many">%1$s altre volte</item>
     </plurals>
 </resources>

@@ -1,11 +1,11 @@
 <resources>
     <string name="app_legal1"><![CDATA[
         <b>Source Code:</b><br />
-        Copyright &#169 2022-2025 Forrest Guice <br />
+        Copyright &#169 2022-2026 Forrest Guice <br />
         Source code available under GPLv3.
     ]]></string>
-    <string name="app_version"><![CDATA[<b>Version:</b>]]> %s</string>
-    <string name="app_provider_version"><![CDATA[<b>Suntimes:</b>]]> %s</string>
+    <string name="app_version"><![CDATA[<b>Version:</b>]]> %1$s</string>
+    <string name="app_provider_version"><![CDATA[<b>Suntimes:</b>]]> %1$s</string>
 
     <string name="app_support_url"><![CDATA[
         <b>Support:</b> visit the
@@ -17,7 +17,7 @@
     <string name="app_changelog_url">https://github.com/forrestguice/SuntimesNFC/blob/master/CHANGELOG.md</string>   <!-- url only (no formatting) -->
     <string name="app_commit_url">https://github.com/forrestguice/SuntimesNFC/commit/</string>   <!-- url only (no formatting) -->
 
-    <string name="format_help"><![CDATA[%s<br/><br/>%s]]></string>
+    <string name="format_help"><![CDATA[%1$s<br/><br/>%2$s]]></string>
     <string-array name="help_topics">      <!-- in order of appearance -->
         <item>@string/help_addon</item>
         <item>@string/help_configuration</item>
@@ -46,10 +46,10 @@
     <string name="label_right_tag">Alarm Dismissed</string>
 
     <string name="label_wrong_tag">Wrong tag!</string>
-    <string name="summary_wrong_tag">Scan at least %s.</string>
+    <string name="summary_wrong_tag">Scan at least %1$s.</string>
     <plurals name="scanNumMoreTimes">
-        <item quantity="one">%s more time</item>
-        <item quantity="other">%s more times</item>
+        <item quantity="one">%1$s more time</item>
+        <item quantity="other">%1$s more times</item>
     </plurals>
 
     <string name="label_not_supported">Not Supported</string>
