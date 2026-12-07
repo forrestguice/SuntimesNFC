@@ -1,9 +1,12 @@
 ### ~
 
-### v0.1.3 (2025-05-04)
-* adds "Material You" app themes.
+### v0.1.3 (2026-12-08)
+* adds "Material You" app themes (Android 12+).
+* adds translation to Italian (it) (contributed by McCio) (#5).
 * updates targetSdkVersion (33 -> 34) (Android 14).
-* updates `agp` (8.5.2), `gradle-wrapper` (8.7), and `SuntimesAddon` (0.5.0) dependencies.
+* updates `agp` (8.5.2), `gradle-wrapper` (8.7), and `SuntimesAddon` (0.5.1) dependencies.
+* the source code is now mirrored to Codeberg (https://codeberg.org/forrestguice/SuntimesNFC).
+* this release rotates the apk signing key.
 
 ### v0.1.2 (2025-11-07)
 * fixes bug where NFC tags cannot be scanned on Android 12+ (#3).
