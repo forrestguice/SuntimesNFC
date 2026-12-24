@@ -8,6 +8,7 @@ An NFC add-on for Suntimes Alarms; dismiss alarms using an NFC tag. It depends o
 * [Bug Reports](#bug-reports)
 * [Privacy and Permissions](#privacy-and-permissions)
 * [Legal Stuff](#legal-stuff)
+* [Project Contributions](#project-contributions)
 
 Features:
 * dismiss alarms using an NFC tag.
@@ -56,3 +57,7 @@ along with Suntimes NFC.  If not, see <http://www.gnu.org/licenses/>.
 
 Icons from:
 * "Google Material Icons" [Apache License 2.0] (https://material.io/icons/)
+
+## Project Contributions
+
+Italian translation by McCio.
